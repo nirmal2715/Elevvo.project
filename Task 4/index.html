@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>My Personal Blog</title>
+  <link rel="stylesheet" href="index.css" />
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <h1>My <span class="accent">Personal</span> Blog</h1>
+        <p class="tagline">Stories about Tech, Travel & Food — thoughtful, simple, lovely.</p>
+      </div>
+
+      <div class="search-wrap" role="search">
+        <input id="searchInput" type="search" placeholder="Search posts by title..." aria-label="Search posts by title" />
+        <button id="clearSearch" class="clear-btn" title="Clear search" aria-label="Clear search">✕</button>
+      </div>
+    </div>
+
+    <nav class="category-bar" aria-label="Categories">
+      <div class="container">
+        <button class="cat-btn active" data-cat="All">All</button>
+        <button class="cat-btn" data-cat="Tech">Tech</button>
+        <button class="cat-btn" data-cat="Travel">Travel</button>
+        <button class="cat-btn" data-cat="Food">Food</button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container main-content">
+    <section id="postsGrid" class="posts-grid" aria-live="polite">
+    </section>
+
+    <div class="pagination" aria-label="Posts pagination">
+      <button id="prevBtn" class="page-btn">Previous</button>
+      <div id="pageIndicator" class="page-indicator">1 / 1</div>
+      <button id="nextBtn" class="page-btn">Next</button>
+    </div>
+
+    <p id="noResults" class="no-results" hidden>No posts found. Try a different category or search term.</p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> My Personal Blog </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
